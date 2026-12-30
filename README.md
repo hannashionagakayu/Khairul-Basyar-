@@ -1,2 +1,0 @@
-# Khairul-Basyar-
-Walimatul khitan
